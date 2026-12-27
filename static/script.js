@@ -1,3 +1,12 @@
+
+async function loadMessages(){
+  let res=await fetch("/messages");
+  let data=await res.json();
+  document.getElementById("messages").innerHTML=
+    data.map(m=>`<div class="msg"><b>💗 ${m.name}</b><p>${m.message}</p></div>`).join("");
+}
+loadMessages();
+
 document.getElementById("form").onsubmit=async function(e){
   e.preventDefault();
   let res=await fetch("/contact",{method:"POST",
@@ -9,6 +18,7 @@ document.getElementById("form").onsubmit=async function(e){
   let data=await res.json();
   document.getElementById("result").textContent=data.message;
   this.reset();
+  loadMessages();
 };
 
 const words=["Student","Web Developer","JavaScript Learner"];
