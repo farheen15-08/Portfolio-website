@@ -1,5 +1,8 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
-body{background:#f4f4f4;text-align:center}
+body{background:linear-gradient(135deg,#fce7f3,#ffdab9);text-align:center;min-height:100vh}
+.name{font-family:'Great Vibes',cursive;font-size:70px;color:#e75480}
 nav{background:#222;color:white;padding:15px;display:flex;justify-content:space-between}
 nav a{color:white;margin:0 10px;text-decoration:none}
 section{padding:50px 20px}
