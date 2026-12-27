@@ -1,13 +1,6 @@
 from flask import Flask, render_template, request, jsonify
-import sqlite3, os
-
 app = Flask(__name__)
-
-def init_db():
-    con = sqlite3.connect("portfolio.db")
-    con.execute("""CREATE TABLE IF NOT EXISTS messages
-    (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT, email TEXT, message TEXT)""")
-    con.commit(); con.close()
+messages = []
 
 @app.route("/")
 def home():
@@ -15,20 +8,13 @@ def home():
 
 @app.route("/contact", methods=["POST"])
 def contact():
-    d = request.get_json()
-    con = sqlite3.connect("portfolio.db")
-    con.execute("INSERT INTO messages(name,email,message) VALUES(?,?,?)",
-                (d["name"], d["email"], d["message"]))
-    con.commit(); con.close()
-    return jsonify({"status": "Message saved successfully!"})
+    data = request.get_json()
+    messages.append({"name": data["name"], "message": data["message"]})
+    return jsonify({"message": "Message sent successfully!"})
 
 @app.route("/messages")
-def messages():
-    con = sqlite3.connect("portfolio.db")
-    rows = con.execute("SELECT * FROM messages").fetchall()
-    con.close()
-    return jsonify(rows)
+def get_messages():
+    return jsonify(messages)
 
-init_db()
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
+    app.run(host="0.0.0.0", port=10000)
