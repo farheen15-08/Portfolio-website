@@ -1,44 +1,58 @@
 
 <!DOCTYPE html>
 <html><head><title>Farheen - Portfolio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="/static/style.css"></head>
 <body>
-<nav><h2>My Portfolio</h2>
-<div><a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#contact">Contact</a>
+<nav><h2>🌸 My Portfolio</h2>
+<div><a href="#about">About</a><a href="#journey">Journey</a>
+<a class="navbtn" href="#contact">Contact</a>
 <button id="theme">🌙</button></div></nav>
 
-<section class="hero"><h1>Hi, I'm <span class="name">Farheen</span></h1>
+<section class="hero">
+<h1>Hi I'm<br><span class="name">Farheen ♡</span></h1>
+<p class="bio">🎓 BSc AIML Student | Learning Web Development | Bengaluru<br>
+💜 Kristu Jayanti Student • Future Web Developer<br>
+💻 I build simple and beautiful websites</p>
 <p>I am a <span id="typing"></span></p>
-<a class="btn" href="#contact">Contact Me</a></section>
-
-<section id="about"><h2>About Me</h2>
-<p>Hi, I'm Farheen, a student at Kristu Jayanti (Deemed to be University), Bengaluru.</p>
-<br>
-<p>I am learning web development and I enjoy building websites.</p>
-<br>
-<p>This is my portfolio website made with HTML, CSS, JavaScript and Python.</p>
+<a class="btn" href="#contact">Contact Me →</a>
 </section>
 
-<section id="skills"><h2>My Skills</h2>
-<div class="cards">
-<div class="card">JavaScript</div>
-<div class="card">CSS3</div>
-<div class="card">HTML5</div>
-<div class="card">Git & GitHub</div>
-<div class="card">Node.js</div>
+<section id="about"><div class="box">
+<h2>About <span class="pink">Me</span></h2>
+<p>Hi, I'm Farheen, a BSc AIML student at Kristu Jayanti (Deemed to be University), Bengaluru.</p><br>
+<p>I am learning web development and I enjoy building websites.</p><br>
+<p>This is my portfolio website made with HTML, CSS, JavaScript and Python.</p>
+<div class="tags"><span>💗 Creative Learner</span><span>💡 Problem Solver</span><span>💻 Web Enthusiast</span><span>🌱 Always Growing</span></div>
+<p class="small">🎓 BSc AIML Student &nbsp;|&nbsp; 🏫 Kristu Jayanti &nbsp;|&nbsp; 📍 Bengaluru, India</p>
 </div></section>
 
-<section id="contact"><h2>Contact Me</h2>
+<section id="journey">
+<h2>My <span class="pink">Journey ♡</span></h2>
+<p>My learning path so far, and where I'm headed next.</p><br>
+<div class="cards">
+<div class="card c1"><span class="year">2025</span><h3>🎓 Started BSc AIML</h3><p>Began my BSc in Artificial Intelligence and Machine Learning at Kristu Jayanti, Bengaluru.</p></div>
+<div class="card c2"><span class="year">2026</span><h3>💻 Learning Web Development</h3><p>Learning HTML, CSS and JavaScript. Building my first projects and growing my skills every day.</p></div>
+<div class="card c3"><span class="year">2026</span><h3>🚀 Future Web Developer</h3><p>Goal to become a skilled web developer and create websites that make a difference.</p></div>
+</div></section>
+
+<section id="contact"><div class="box">
+<h2>Contact <span class="pink">Me</span></h2>
+<p>Have a question, suggestion, or just want to say hi?<br>Feel free to send me a message!</p><br>
+<p>📍 Bengaluru, India &nbsp;|&nbsp; 🎓 Kristu Jayanti</p><br>
 <form id="form">
 <input id="name" placeholder="Your Name" required>
 <input id="email" type="email" placeholder="Your Email" required>
 <textarea id="message" placeholder="Your Message" required></textarea>
-<button>Send Message</button><p id="result"></p>
-</form></section>
+<button>Send Message ✈️</button><p id="result"></p>
+</form></div>
+
+<h2 style="margin-top:40px"><span class="pink">Messages</span> Public ♡</h2>
+<p>Kind words and notes from visitors, thank you for stopping by!</p>
+<div id="messages"></div>
+</section>
 
 <button id="topBtn">⬆️</button>
-<footer>© 2026 Farheen</footer>
+<footer>Made with 💗 by Farheen • My Portfolio © 2026</footer>
 <script src="/static/script.js"></script>
 </body></html>
